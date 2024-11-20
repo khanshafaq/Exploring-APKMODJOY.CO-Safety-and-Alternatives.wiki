@@ -1,4 +1,4 @@
-Welcome, mobile enthusiasts! Are you craving a fresh injection of excitement into your digital life? Look no further than [APKMODJOY.CO](http://apkmodjoy.co/), your one-stop shop for all things mobile apps and games! Whether you're a seasoned gamer or a casual app explorer, our platform caters to every desire.
+Welcome, mobile enthusiasts! Are you craving a fresh injection of excitement into your digital life? Look no further than [APKMODJOY.CO](http://apkmodjoy.co/) your one-stop shop for all things mobile apps and games! Whether you're a seasoned gamer or a casual app explorer, our platform caters to every desire.
 
 Dive into a Sea of Possibilities
 
